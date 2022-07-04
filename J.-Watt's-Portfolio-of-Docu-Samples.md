@@ -2,7 +2,13 @@
 ## Sub-title
 Here is my documentation.
 
+column 1 | column 2 | column 3 | column 4 |
+--- | ---- | ---- | --- |
 
-column1 | column2 | column3 |
+
+
+col1 | col2 | col3 |
 --- | ---- | ---- |
 col1 text | col2 text | col3 text |
+
+![Stormtrooper on a unicycle](https://github.com/jmwatt1/user-assistance-jwatt/blob/main/DSC00852.jpg)
