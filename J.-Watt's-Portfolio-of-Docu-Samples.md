@@ -12,3 +12,5 @@ col1 | col2 | col3 |
 col1 text | col2 text | col3 text |
 
 ![Scout trooper on a unicycle](https://github.com/jmwatt1/user-assistance-jwatt/blob/main/DSC00852.jpg)
+
+[joesmith@xyz.com](mailto:joesmith@xyz.com)
