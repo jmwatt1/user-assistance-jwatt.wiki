@@ -15,7 +15,6 @@ To make your work easier, there are several templates that represent the differe
 | Task | Use this section to provide instructional information, answering the question "How do I do this?" |
 | Reference | Use this section to provide additional information, such as a table with reference values, or other helpful information |
 
-
 ## Concept
 ### Summary
 _In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
