@@ -11,7 +11,6 @@ To make your work easier, there are several templates that represent the differe
 
 | Infomation type | Description |
 --- | ---
-
 | Concept | Use this section to provide conceptual information, answering the question "What is this?" |
 | Task | Use this section to provide instructional information, answering the question "How do I do this?" |
 | Reference | Use this section to provide additional information, such as a table with reference values, or other helpful information |
