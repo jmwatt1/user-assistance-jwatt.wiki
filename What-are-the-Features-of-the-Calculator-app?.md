@@ -6,5 +6,5 @@ You can use the Calculator to:
 * Divide numbers
 * Multiply numbers
 
-### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+The app comes in various formats, depending on your needs (Basic, Scientific, etc.).
+
