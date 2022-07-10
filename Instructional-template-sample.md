@@ -32,7 +32,8 @@ _In this section provide information on the steps, knowledge, or artifacts that 
 _In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
 ### Results
 _In this section provide information on the expected result, once the user performs the steps of the task._
-
+### Example _(optional)_
+_In this section show an example of the performing the steps that achieve the expected result._
 ## Reference
 ### Summary
 _In this section provide a brief summary of the reference information plan (???). This should allow the users to understand what they will find on this page._
